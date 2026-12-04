@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/Baileys-7.x-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Baileys 7"/>
 <img src="https://img.shields.io/badge/TypeScript-examples-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript examples"/>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0A0D14?style=for-the-badge" alt="MIT License"/></a>
-<a href="https://tecalediaz.com"><img src="https://img.shields.io/badge/by-TecAlediaz-e94560?style=for-the-badge" alt="by TecAlediaz"/></a>
+<a href="https://tecalediaz.com"><img src="https://img.shields.io/badge/by-TecAlediaz-e94560?style=for-the-badge&labelColor=0A0D14" alt="by TecAlediaz"/></a>
 
 </div>
 
